@@ -1,0 +1,19 @@
+{
+  "files_created": [],
+  "files_modified": [".gitignore", "README.md"],
+  "decisions": [
+    {
+      "what": "Added missing .gitignore patterns to existing file rather than rewriting",
+      "why": "The file already contained a comprehensive Python gitignore; only the Django/project-specific patterns specified in the task were missing (.env.local, /staticfiles/, /mediafiles/, *.sqlite3-journal, .DS_Store, *.swp, docker-compose.override.yml) and IDE patterns (.vscode/, .idea/) were commented out and needed to be activated."
+    },
+    {
+      "what": "Replaced commented-out .idea/ and .vscode/ entries with active uncommented entries",
+      "why": "The spec explicitly requires .vscode/ and .idea/ as active ignore patterns; they existed only as commented-out suggestions in the original file."
+    },
+    {
+      "what": "Rewrote README.md with full project overview as specified",
+      "why": "The existing README contained only an incomplete sentence; the spec required a complete document with project title, company description, services list, tech stack table, page architecture, and placeholder sections."
+    }
+  ],
+  "tools_used": ["Read", "Edit", "Write"]
+}
